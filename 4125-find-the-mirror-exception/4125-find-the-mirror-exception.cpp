@@ -12,9 +12,7 @@ public:
             {
                 y=y*10+(x%10);
                 x=x/10;
-            }
-            if(y==x)continue;
-            else if(!st.count(y))return nums[i];
+            }if(!st.count(y))return nums[i];
         }
 
         return -1;
