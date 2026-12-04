@@ -479,6 +479,7 @@ all the leetcode questions
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/Utkarshs19/My_leetcode/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3853-merge-close-characters](https://github.com/Utkarshs19/My_leetcode/tree/master/3853-merge-close-characters) |
 | [3860-unique-email-groups](https://github.com/Utkarshs19/My_leetcode/tree/master/3860-unique-email-groups) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Utkarshs19/My_leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -1661,6 +1662,7 @@ all the leetcode questions
 | [3643-flip-square-submatrix-vertically](https://github.com/Utkarshs19/My_leetcode/tree/master/3643-flip-square-submatrix-vertically) |
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/Utkarshs19/My_leetcode/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3752-lexicographically-smallest-negated-permutation-that-sums-to-target](https://github.com/Utkarshs19/My_leetcode/tree/master/3752-lexicographically-smallest-negated-permutation-that-sums-to-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Utkarshs19/My_leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
